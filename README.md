@@ -6,7 +6,7 @@
 ![Vanilla JS](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
 ![License](https://img.shields.io/badge/License-MIT-1f5c3d)
 
-**Surplus food, redirected.** Replate connects food donors — restaurants, bakeries and households — with verified NGOs that pick up surplus food and distribute it to people who need it, usually within hours.
+**Surplus food, redirected.** Replate connects food donors - restaurants, bakeries and households - with verified NGOs that pick up surplus food and distribute it to people who need it, usually within hours.
 
 ## The problem
 
@@ -113,15 +113,3 @@ Replate-Food-Platform/
 This project is licensed under the MIT License.
 ```
 
-### GitHub par push karne ka final tarika:
-
-Agar tum ne locally code likhna shuru kar diya hai, toh terminal mein yeh run karna:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Replate Food Platform"
-git branch -M main
-git remote add origin https://github.com/khdxsohee/Replate-Food-Platform.git
-git push -u origin main
-```
