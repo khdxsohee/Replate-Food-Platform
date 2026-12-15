@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Replate - Rescue surplus food</title>
+  <meta name="description" content="Replate connects restaurants and households with NGOs so surplus food feeds people, not landfills.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/">Replate<span>.</span></a>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="login.html" class="btn ghost small">Log in</a>
+        <a href="register.html" class="btn small">Create account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">Surplus food rescue</p>
+      <h1>Good food should feed people, not landfills.</h1>
+      <p class="lede">Replate connects restaurants, bakeries and households that have surplus food with verified NGOs who pick it up and distribute it - usually within hours.</p>
+      <div class="hero-actions">
+        <a href="register.html?role=donor" class="btn">Donate surplus food</a>
+        <a href="register.html?role=ngo" class="btn ghost">Register an NGO</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>Rescued</dt><dd><span id="stat-kg">-</span> kg</dd></div>
+        <div><dt>Open listings</dt><dd id="stat-open">-</dd></div>
+        <div><dt>NGO partners</dt><dd id="stat-ngos">-</dd></div>
+      </dl>
+    </section>
+
+    <section id="how" class="steps">
+      <div class="step">
+        <span class="num">01</span>
+        <h3>List surplus</h3>
+        <p>A donor posts what they have, how much, and until when it can be picked up.</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>NGO claims</h3>
+        <p>A verified local NGO claims the listing and coordinates the pickup directly.</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>Food delivered</h3>
+        <p>The NGO marks the drop-off complete. Both sides keep a record of the handover.</p>
+      </div>
+    </section>
+
+    <section class="audiences">
+      <div class="card">
+        <h3>For donors</h3>
+        <ul>
+          <li>List surplus in under a minute</li>
+          <li>Set a pickup deadline that matches food safety</li>
+          <li>Keep a record of everything redirected</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>For NGOs</h3>
+        <ul>
+          <li>Browse live listings by city</li>
+          <li>Claim a pickup and coordinate directly</li>
+          <li>Build a verifiable distribution history</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Replate - Final Year Project. Built with Node.js, Express and MySQL.</p>
+      <p class="mono">© 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/home.js"></script>
+</body>
+</html>
