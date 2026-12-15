@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account - Replate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Replate<span>.</span></a>
+      <nav><a href="login.html">Already have an account? Log in</a></nav>
+    </div>
+  </header>
+
+  <main class="auth-wrap">
+    <h1>Create your account</h1>
+    <p class="auth-note">NGO accounts are verified by an admin before they can claim donations.</p>
+    <p class="form-error" id="form-error" hidden></p>
+    <form id="register-form">
+      <label for="name">Full name</label>
+      <input id="name" required>
+      <label for="email">Email</label>
+      <input id="email" type="email" required autocomplete="email">
+      <label for="password">Password</label>
+      <input id="password" type="password" minlength="8" required autocomplete="new-password">
+      <label for="phone">Phone</label>
+      <input id="phone" type="tel">
+      <label for="role">I am a</label>
+      <select id="role">
+        <option value="donor">Donor - restaurant, bakery or household</option>
+        <option value="ngo">NGO - food distribution organisation</option>
+      </select>
+      <div id="org-field">
+        <label for="org_name">Organisation name</label>
+        <input id="org_name">
+      </div>
+      <p style="margin-top:18px"><button class="btn" type="submit">Create account</button></p>
+    </form>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
